@@ -1,0 +1,15 @@
+*.exe
+*.o
+*.obj
+*.dll
+*.log
+*.tmp
+
+reports/*.txt
+reports/*.csv
+
+.vscode/
+.idea/
+
+*.pdb
+*.ilk
